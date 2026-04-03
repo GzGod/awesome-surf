@@ -37,25 +37,27 @@
 
 > On-chain data dashboards and visualization tools built with Surf API
 
-_Be the first to contribute! See [how to submit](#contributing)._
+- [market_dashboard.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/market_dashboard.py) — Terminal market dashboard: prices, fear & greed, DeFi TVL, futures
+- [dashboard-template](https://github.com/build-with-surf/dashboard-template) — Next.js + Surf API on-chain data visualization starter kit
 
 ## Trading & Arbitrage
 
 > Trading signals, arbitrage monitors, and strategy tools
 
-_Be the first to contribute!_
+- [funding_rate_scanner.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/funding_rate_scanner.py) — Cross-exchange funding rate scanner for arbitrage opportunities
 
 ## On-Chain Analytics
 
 > Deep on-chain data analysis and monitoring tools
 
-_Be the first to contribute!_
+- [whale_tracker.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/whale_tracker.py) — Whale wallet cross-chain asset tracker (supports ENS)
 
 ## Social & Sentiment
 
 > Twitter sentiment analysis, KOL tracking, and social signal tools
 
-_Be the first to contribute!_
+- [mindshare_monitor.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/mindshare_monitor.py) — Project Twitter mindshare monitor with anomaly detection
+- [kol_analyzer.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/kol_analyzer.py) — Batch KOL influence analysis and ranking
 
 ## Portfolio Management
 
