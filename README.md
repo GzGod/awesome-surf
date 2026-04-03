@@ -37,25 +37,27 @@
 
 > 基于 Surf API 构建的链上数据看板和可视化工具
 
-_等你来贡献第一个！看 [如何提交](#贡献指南)_
+- [market_dashboard.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/market_dashboard.py) — 终端市场仪表盘：价格、恐贪指数、DeFi TVL、期货数据一屏看完
+- [dashboard-template](https://github.com/build-with-surf/dashboard-template) — Next.js + Surf API 链上数据可视化快速起步模板
 
 ## 交易 & 套利
 
 > 交易信号、套利监控、策略工具
 
-_等你来贡献第一个！_
+- [funding_rate_scanner.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/funding_rate_scanner.py) — 跨交易所资金费率扫描，自动发现套利机会
 
 ## 链上分析
 
 > 链上数据深度分析和监控工具
 
-_等你来贡献第一个！_
+- [whale_tracker.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/whale_tracker.py) — 巨鲸钱包跨链资产追踪（支持 ENS）
 
 ## 社交 & 舆情
 
 > Twitter 舆情分析、KOL 追踪、社交信号工具
 
-_等你来贡献第一个！_
+- [mindshare_monitor.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/mindshare_monitor.py) — 项目 Twitter Mindshare 监控与异动检测
+- [kol_analyzer.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/kol_analyzer.py) — KOL 影响力批量分析与排名
 
 ## 资产管理
 
