@@ -18,6 +18,11 @@
   <a href="https://x.com/SurfAI">Twitter</a>
 </p>
 
+
+<p align="center">
+  [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/build-with-surf/awesome-surf?style=flat-square)](https://github.com/build-with-surf/awesome-surf/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+</p>
+
 ---
 
 ## Contents
