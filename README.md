@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="./README.en.md">English</a> | <a href="./README.md">中文</a>
+  <a href="./README.md">English</a> | <a href="./README.zh-CN.md">中文</a>
 </p>
 
 <p align="center">
@@ -9,99 +9,99 @@
 <h1 align="center">Awesome Surf</h1>
 
 <p align="center">
-  基于 <a href="https://asksurf.ai">Surf</a> 构建的工具、Demo 和资源合集
+  A curated list of tools, demos, and resources built with <a href="https://asksurf.ai">Surf</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/build-with-surf/awesome-surf/pulls">提交你的项目</a> &bull;
-  <a href="https://asksurf.ai">Surf 官网</a> &bull;
+  <a href="https://github.com/build-with-surf/awesome-surf/pulls">Submit yours</a> &bull;
+  <a href="https://asksurf.ai">Surf Website</a> &bull;
   <a href="https://x.com/SurfAI">Twitter</a>
 </p>
 
 ---
 
-## 目录
+## Contents
 
-- [数据看板 & 可视化](#数据看板--可视化)
-- [交易 & 套利](#交易--套利)
-- [链上分析](#链上分析)
-- [社交 & 舆情](#社交--舆情)
-- [资产管理](#资产管理)
-- [Agent & 自动化](#agent--自动化)
-- [趣味 & 社交](#趣味--社交)
-- [教程 & 指南](#教程--指南)
-
----
-
-## 数据看板 & 可视化
-
-> 基于 Surf API 构建的链上数据看板和可视化工具
-
-- [market_dashboard.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/market_dashboard.py) — 终端市场仪表盘：价格、恐贪指数、DeFi TVL、期货数据一屏看完
-- [dashboard-template](https://github.com/build-with-surf/dashboard-template) — Next.js + Surf API 链上数据可视化快速起步模板
-
-## 交易 & 套利
-
-> 交易信号、套利监控、策略工具
-
-- [funding_rate_scanner.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/funding_rate_scanner.py) — 跨交易所资金费率扫描，自动发现套利机会
-
-## 链上分析
-
-> 链上数据深度分析和监控工具
-
-- [whale_tracker.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/whale_tracker.py) — 巨鲸钱包跨链资产追踪（支持 ENS）
-
-## 社交 & 舆情
-
-> Twitter 舆情分析、KOL 追踪、社交信号工具
-
-- [mindshare_monitor.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/mindshare_monitor.py) — 项目 Twitter Mindshare 监控与异动检测
-- [kol_analyzer.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/kol_analyzer.py) — KOL 影响力批量分析与排名
-
-## 资产管理
-
-> 多钱包追踪、资产监控、风险管理工具
-
-_等你来贡献第一个！_
-
-## Agent & 自动化
-
-> 基于 Surf 的自主 Agent 和工作流自动化
-
-_等你来贡献第一个！_
-
-## 趣味 & 社交
-
-> 有意思的项目 — 性格测试、匹配、小游戏
-
-_等你来贡献第一个！_
-
-## 教程 & 指南
-
-> Surf API 和平台的学习资源
-
-- [surf-api-docs](https://github.com/build-with-surf/surf-api-docs) — 社区维护的教程和最佳实践
-- [dashboard-template](https://github.com/build-with-surf/dashboard-template) — Next.js + Surf API 快速起步模板
+- [Dashboards & Visualization](#dashboards--visualization)
+- [Trading & Arbitrage](#trading--arbitrage)
+- [On-Chain Analytics](#on-chain-analytics)
+- [Social & Sentiment](#social--sentiment)
+- [Portfolio Management](#portfolio-management)
+- [Agents & Automation](#agents--automation)
+- [Fun & Social](#fun--social)
+- [Tutorials & Guides](#tutorials--guides)
 
 ---
 
-## 贡献指南
+## Dashboards & Visualization
 
-1. Fork 这个仓库
-2. 在对应分类下添加你的项目，格式：
-   ```
-   - [项目名](链接) — 一句话描述
-   ```
-3. 提交 Pull Request
+> On-chain data dashboards and visualization tools built with Surf API
 
-**要求：**
-- 项目必须使用 Surf API 或平台
-- 需要有可用的 Demo、线上链接或清晰的 README
-- 每个 PR 只提交一个项目
+- [market_dashboard.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/market_dashboard.py) — Terminal market dashboard: prices, fear & greed, DeFi TVL, futures
+- [dashboard-template](https://github.com/build-with-surf/dashboard-template) — Next.js + Surf API on-chain data visualization starter kit
+
+## Trading & Arbitrage
+
+> Trading signals, arbitrage monitors, and strategy tools
+
+- [funding_rate_scanner.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/funding_rate_scanner.py) — Cross-exchange funding rate scanner for arbitrage opportunities
+
+## On-Chain Analytics
+
+> Deep on-chain data analysis and monitoring tools
+
+- [whale_tracker.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/whale_tracker.py) — Whale wallet cross-chain asset tracker (supports ENS)
+
+## Social & Sentiment
+
+> Twitter sentiment analysis, KOL tracking, and social signal tools
+
+- [mindshare_monitor.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/mindshare_monitor.py) — Project Twitter mindshare monitor with anomaly detection
+- [kol_analyzer.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/kol_analyzer.py) — Batch KOL influence analysis and ranking
+
+## Portfolio Management
+
+> Multi-wallet trackers, asset monitors, and risk management tools
+
+_Be the first to contribute!_
+
+## Agents & Automation
+
+> Autonomous agents and workflow automation powered by Surf
+
+_Be the first to contribute!_
+
+## Fun & Social
+
+> Creative and social projects — personality tests, matching, games
+
+_Be the first to contribute!_
+
+## Tutorials & Guides
+
+> Learning resources for Surf API and platform
+
+- [surf-api-docs](https://github.com/build-with-surf/surf-api-docs) — Community-maintained tutorials and best practices
+- [dashboard-template](https://github.com/build-with-surf/dashboard-template) — Next.js + Surf API starter kit
+
+---
+
+## Contributing
+
+1. Fork this repo
+2. Add your project under the relevant category in this format:
+   ```
+   - [Project Name](link) — One-line description
+   ```
+3. Submit a Pull Request
+
+**Requirements:**
+- Project must use Surf API or platform
+- Include a working demo, live link, or clear README
+- One project per PR
 
 ---
 
 <p align="center">
-  <sub><a href="https://github.com/build-with-surf">Build with Surf</a> 社区项目</sub>
+  <sub>Part of the <a href="https://github.com/build-with-surf">Build with Surf</a> community</sub>
 </p>
