@@ -45,6 +45,8 @@
 - [market_dashboard.py](https://github.com/build-with-surf/surf-api-docs/blob/main/examples/python/market_dashboard.py) — Terminal market dashboard: prices, fear & greed, DeFi TVL, futures
 - [dashboard-template](https://github.com/build-with-surf/dashboard-template) — Next.js + Surf API on-chain data visualization starter kit
 
+- [usd1-dashboard-source](https://github.com/GzGod/usd1-dashboard-source) - USD1 monitoring dashboard covering peg deviation, reserves, on-chain activity, and social sentiment
+
 ## Trading & Arbitrage
 
 > Trading signals, arbitrage monitors, and strategy tools
